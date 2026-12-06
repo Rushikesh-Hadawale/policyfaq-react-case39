@@ -1,0 +1,36 @@
+{
+  "browser": "Chromium 158.0.8127.0",
+  "source": "Chrome DevTools Protocol Accessibility.getPartialAXTree and Accessibility.getFullAXTree, paired with DOM hidden values",
+  "excerpts": [
+    {
+      "stage": "Initially focused",
+      "role": "button",
+      "name": "How do I file a reimbursement claim?",
+      "expanded": false,
+      "focused": true,
+      "aria-controls": "answer-claim-start",
+      "panelHidden": true,
+      "answerTextInTree": false
+    },
+    {
+      "stage": "After Enter",
+      "role": "button",
+      "name": "How do I file a reimbursement claim?",
+      "expanded": true,
+      "focused": true,
+      "aria-controls": "answer-claim-start",
+      "panelHidden": false,
+      "answerTextInTree": true
+    },
+    {
+      "stage": "After Space",
+      "role": "button",
+      "name": "How do I file a reimbursement claim?",
+      "expanded": false,
+      "focused": true,
+      "aria-controls": "answer-claim-start",
+      "panelHidden": true,
+      "answerTextInTree": false
+    }
+  ]
+}
